@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @YuriyTereikovskyi
-- 👀 I’m interested in  Middle Front-end developer (Верстальщик)
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
+- 👀 I’m interested in  Junior Front-end developer (Верстальщик)
+- 🌱 I’m currently learning JS, React, 
+- 💞️ I’m looking to collaborate on Kiyv
 - 📫 How to reach me ...
 
 <!---
